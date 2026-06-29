@@ -42,7 +42,7 @@
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/",
-          "height": 90
+          "height": 108
         },
         "id": "5b0be95b",
         "outputId": "69e73259-fcc0-477e-dd9a-62b58b160c81"
@@ -55,7 +55,7 @@
         "for fn in uploaded.keys():\n",
         "  print(f'User uploaded file \"{fn}\" with length {len(uploaded[fn])} bytes')\n"
       ],
-      "execution_count": 2,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "display_data",
@@ -263,7 +263,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 8,
+      "execution_count": null,
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/",
@@ -779,7 +779,7 @@
         "plt.grid(axis='y', linestyle='--', alpha=0.7)\n",
         "plt.show()"
       ],
-      "execution_count": 6,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -1093,7 +1093,7 @@
         "# Re-run the rest of the pipeline with the cleaned DataFrame\n",
         "# The subsequent cells in the original notebook will need to be re-executed or modified to use `df_cleaned`"
       ],
-      "execution_count": 7,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
